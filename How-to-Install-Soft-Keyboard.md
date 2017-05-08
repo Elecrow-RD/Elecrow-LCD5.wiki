@@ -91,7 +91,8 @@ Button {
     id=/usr/local/share/applications/toggle-matchbox-keyboard.desktop
     }
 ```
-The following picture are the effect after Modification imge ###Step 8: Execute the following command and restart after modification,if successfully, you can see a virtual keyboard Icon on the taskbar of screen.
+The following picture are the effect after Modification imge 
+### Step 8: Execute the following command and restart after modification,if successfully, you can see a virtual keyboard Icon on the taskbar of screen.
 ```
 sudo reboot
 ```
