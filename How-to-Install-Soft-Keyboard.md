@@ -12,7 +12,8 @@ cd matchbox-keyboard
 chmod +x autogen.sh
 sudo ./autogen.sh
 ```
-**Note**: "./autogen.sh" execution time needs about a few minutes,It will shows as picrtured after correct implementation. If not similiar as pictured after implementation, you need check if there are error tips image
+**Note**: "./autogen.sh" execution time needs about a few minutes,It will shows as picrtured after correct implementation. If not similiar as pictured after implementation, you need check if there are error tips 
+![image](https://github.com/Elecrow-keen/Picture/blob/master/Soft%20Keyboard/SK01.png)
 
 Then execute:
 ```
@@ -23,7 +24,8 @@ sudo make install
 ```
 sudo apt-get install libmatchbox1 -y
 ```
-As follow: image 
+As follow:
+![image](https://github.com/Elecrow-keen/Picture/blob/master/Soft%20Keyboard/SK02.png)
 ### Step 4: Create a virtual keyboard to start the script
 ```
 sudo nano /usr/bin/toggle-matchbox-keyboard.sh
@@ -91,7 +93,8 @@ Button {
     id=/usr/local/share/applications/toggle-matchbox-keyboard.desktop
     }
 ```
-The following picture are the effect after Modification imge 
+The following picture are the effect after Modification
+![image](https://github.com/Elecrow-keen/Picture/blob/master/Soft%20Keyboard/SK03.jpg)
 ### Step 8: Execute the following command and restart after modification,if successfully, you can see a virtual keyboard Icon on the taskbar of screen.
 ```
 sudo reboot
