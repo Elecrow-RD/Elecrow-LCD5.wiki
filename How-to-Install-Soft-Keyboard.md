@@ -7,7 +7,7 @@ sudo apt-get install libfakekey-dev libpng-dev libxft-dev autoconf libtool -y
 ```
 ### Step 2: Install the virtual keyboard “matchbox-keyboard”
 ```
-git clone https://github.com/SmrazaKeen/matchbox-keyboard.git
+git clone https://github.com/Elecrow-keen/matchbox-keyboard.git
 cd matchbox-keyboard
 chmod +x autogen.sh
 sudo ./autogen.sh
